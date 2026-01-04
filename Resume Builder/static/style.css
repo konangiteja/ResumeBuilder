@@ -688,4 +688,77 @@ ______________________________________________________ */
     box-shadow: 0 6px 15px rgba(0,0,0,0.25);
   }
 }
+/* =========================
+   RESPONSIVE HEADER
+========================= */
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    padding: 14px 16px;
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: 20px;
+    margin-bottom: 4px;
+  }
+
+  .header nav {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    overflow-x: auto;
+    width: 100%;
+    gap: 14px;
+    padding-bottom: 6px;
+  }
+
+  .header nav a {
+    font-size: 13px;
+    white-space: nowrap;
+    margin: 0;
+  }
+
+  .theme-toggle {
+    margin: 4px 0 0;
+    padding: 7px 14px;
+    font-size: 14px;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 18px;
+  }
+
+  .header nav a {
+    font-size: 12px;
+  }
+
+  .theme-toggle {
+    font-size: 10px;
+    padding: 6px 12px;
+   
+  }
+}
+/* Reduce nav link spacing */
+.header nav {
+  gap: 12px; /* default desktop */
+}
+
+@media (max-width: 768px) {
+  .header nav {
+    gap: 9px; /* mobile spacing */
+  }
+}
+
+@media (max-width: 480px) {
+  .header nav {
+    gap: 9px; /* very small screens */
+  }
+}
+
+
 
