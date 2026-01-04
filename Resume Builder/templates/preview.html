@@ -1,0 +1,106 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume Preview</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+    .resume {
+      max-width: 800px;
+      margin: 50px auto;
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+    }
+    h1 { color: #5f1ce4; }
+    h3 { margin-top: 25px; }
+    p { line-height: 1.6; }
+  </style>
+</head>
+<body>
+
+<div class="resume">
+  <h1>{{ data.name }}</h1>
+  <p><strong>Email:</strong> {{ data.email }}</p>
+  <p><strong>Phone:</strong> {{ data.phone }}</p>
+  <p><strong>Address:</strong> {{ data.address }}</p>
+
+  <h3>Career Objective</h3>
+  <p>{{ data.objective }}</p>
+
+  <h3>Education</h3>
+  <p>{{ data.masters }}</p>
+  <p>{{ data.degree }}</p>
+  <p>{{ data.inter }}</p>
+
+  <h3>Skills</h3>
+  <p>{{ data.skills }}</p>
+
+  <h3>Internships & Certifications</h3>
+  <p>{{ data.internships }}</p>
+
+  <h3>Languages</h3>
+  <p>{{ data.languages }}</p>
+
+  <br>
+  <button onclick="window.print()">Download PDF</button>
+</div>
+
+</body>
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume Preview</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="resume">
+
+  <div class="resume-header">
+    <h1>{{ data.name }}</h1>
+    <p>{{ data.email }} | {{ data.phone }} | {{ data.address }}</p>
+  </div>
+
+  <div class="resume-section">
+    <h3>Career Objective</h3>
+    <p>{{ data.objective }}</p>
+  </div>
+
+  <div class="resume-section">
+    <h3>Education</h3>
+    <p>{{ data.masters }}</p>
+    <p>{{ data.degree }}</p>
+    <p>{{ data.inter }}</p>
+  </div>
+
+  <div class="resume-section">
+    <h3>Skills</h3>
+    <p>{{ data.skills }}</p>
+  </div>
+
+  <div class="resume-section">
+    <h3>Internships & Certifications</h3>
+    <p>{{ data.internships }}</p>
+  </div>
+
+  <div class="resume-section">
+    <h3>Projects</h3>
+    <p>{{ data.Projects }}</p>
+  </div>
+
+  <button onclick="window.print()">Download PDF</button>
+
+</div>
+
+</body>
+</html>
+
+
